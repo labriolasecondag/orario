@@ -36,6 +36,13 @@
       "uscita": "",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "1F",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
@@ -67,7 +74,7 @@
       "classe": "1E (TUTTA)",
       "ora": "3",
       "aula": "121",
-      "docente": "CAMILLERI"
+      "docente": "FORCELLINO"
     },
     {
       "classe": "3G (TUTTA)",
@@ -80,6 +87,30 @@
       "ora": "5",
       "aula": "113",
       "docente": "SCACCIA"
+    },
+    {
+      "classe": "5F",
+      "ora": "4",
+      "aula": "219",
+      "docente": "SCACCIA"
+    },
+    {
+      "classe": "3F",
+      "ora": "2",
+      "aula": "CHI",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "3G",
+      "ora": "3",
+      "aula": "207",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "2G",
+      "ora": "3",
+      "aula": "118",
+      "docente": "MALLONI"
     }
   ],
   "cambi_aula": [
@@ -108,7 +139,7 @@
       "docente": ""
     },
     {
-      "ora": "5",
+      "ora": "5/6",
       "classe": "4A",
       "aula": "129",
       "docente": ""
