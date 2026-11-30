@@ -1,9 +1,37 @@
 {
-  "data": "30/11/2026",
-  "giorno_settimana": 0,
+  "data": "01/12/2026",
+  "giorno_settimana": 1,
   "ingressi_uscite": [
     {
-      "classe": "3G",
+      "classe": "1F",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2E",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5E",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2D",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4C",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
@@ -11,144 +39,93 @@
     },
     {
       "classe": "5D",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "4D",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "MORETTI post. in 2hTASSETTI post. in 3h",
-      "aula": "CHI"
-    },
-    {
-      "classe": "4B",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "4I",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1F",
+      "classe": "5A",
       "ingresso": "",
-      "uscita": "12.10",
-      "sostituzione": "",
+      "uscita": "13.05",
+      "sostituzione": "anticipa AGRAMANTI in 5 ora AULA 223",
       "aula": ""
     }
   ],
   "sostituzioni": [
     {
-      "classe": "1A",
-      "ora": "4",
-      "aula": "208",
-      "docente": "PETRUCCI"
-    },
-    {
-      "classe": "4I",
-      "ora": "5",
-      "aula": "208",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "3D",
-      "ora": "3",
-      "aula": "110",
-      "docente": "FORTE"
-    },
-    {
-      "classe": "3E",
+      "classe": "1B",
       "ora": "2",
-      "aula": "227",
-      "docente": "FATTORUSO"
+      "aula": "116",
+      "docente": "GALLO"
     },
     {
-      "classe": "1E (TUTTA)",
+      "classe": "1B",
       "ora": "3",
-      "aula": "121",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "3G (TUTTA)",
-      "ora": "4",
-      "aula": "204",
-      "docente": "TORELLI"
-    },
-    {
-      "classe": "4E (TUTTA)",
-      "ora": "5",
-      "aula": "113",
+      "aula": "116",
       "docente": "SCACCIA"
     },
     {
-      "classe": "5F",
+      "classe": "1E",
       "ora": "4",
-      "aula": "219",
-      "docente": "SCACCIA"
+      "aula": "217",
+      "docente": "LAUDANI"
     },
     {
-      "classe": "3F",
-      "ora": "2",
-      "aula": "CHI",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "3G",
+      "classe": "4F",
       "ora": "3",
-      "aula": "207",
-      "docente": "FATTORUSO"
+      "aula": "224",
+      "docente": "GALLO"
     },
     {
-      "classe": "2G",
-      "ora": "3",
-      "aula": "118",
-      "docente": "MALLONI"
+      "classe": "4E",
+      "ora": "4",
+      "aula": "224",
+      "docente": "ABENANTE"
+    },
+    {
+      "classe": "5G",
+      "ora": "5",
+      "aula": "116",
+      "docente": "GALLO"
     }
   ],
   "cambi_aula": [
     {
-      "ora": "5/6",
+      "ora": "4",
+      "classe": "1E",
+      "aula": "217",
+      "docente": ""
+    },
+    {
+      "ora": "5",
+      "classe": "2L",
+      "aula": "108",
+      "docente": ""
+    },
+    {
+      "ora": "6",
+      "classe": "1F",
+      "aula": "101",
+      "docente": ""
+    },
+    {
+      "ora": "4",
+      "classe": "1F",
+      "aula": "205",
+      "docente": ""
+    },
+    {
+      "ora": "3/4",
       "classe": "4G",
       "aula": "207",
       "docente": ""
     },
     {
-      "ora": "5",
-      "classe": "5G",
-      "aula": "210",
-      "docente": ""
-    },
-    {
-      "ora": "4/5",
-      "classe": "2F+2L",
-      "aula": "A.M.",
-      "docente": "FREDDO"
-    },
-    {
       "ora": "4",
       "classe": "3A",
-      "aula": "129",
+      "aula": "218",
       "docente": ""
-    },
-    {
-      "ora": "5/6",
-      "classe": "4A",
-      "aula": "129",
-      "docente": ""
-    },
-    {
-      "ora": "4",
-      "classe": "1M",
-      "aula": "211",
-      "docente": "GALATI"
     }
   ]
 }
