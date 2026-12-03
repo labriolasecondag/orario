@@ -50,6 +50,27 @@
       "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "5C",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "1G",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4D",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
@@ -88,6 +109,48 @@
       "ora": "4",
       "aula": "ECDL",
       "docente": "PETRUCCI"
+    },
+    {
+      "classe": "1C",
+      "ora": "2",
+      "aula": "LINUX",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "1D",
+      "ora": "4",
+      "aula": "LINUX",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "OLIMPIADI",
+      "ora": "5",
+      "aula": "205",
+      "docente": "MALLONI"
+    },
+    {
+      "classe": "OLIMPIADI",
+      "ora": "5",
+      "aula": "218",
+      "docente": "MOSCARELLI"
+    },
+    {
+      "classe": "OLIMPIADI",
+      "ora": "5/6",
+      "aula": "225",
+      "docente": "GALLO"
+    },
+    {
+      "classe": "OLIMPIADI",
+      "ora": "6",
+      "aula": "205",
+      "docente": "DELLA VENTURA"
+    },
+    {
+      "classe": "OLIMPIADI",
+      "ora": "6",
+      "aula": "218",
+      "docente": "GIAMMEI"
     }
   ],
   "cambi_aula": [
@@ -118,8 +181,20 @@
     {
       "ora": "3",
       "classe": "2D",
-      "aula": "217",
+      "aula": "227",
       "docente": ""
+    },
+    {
+      "ora": "2/3",
+      "classe": "5C",
+      "aula": "217",
+      "docente": "MOSER/SESTITO"
+    },
+    {
+      "ora": "3",
+      "classe": "4F",
+      "aula": "222",
+      "docente": "REPOLE"
     }
   ]
 }
