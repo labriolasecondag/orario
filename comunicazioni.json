@@ -1,72 +1,30 @@
 {
   "data": "03/12/2026",
-  "giorno_settimana": 3,
+  "giorno_settimana": 4,
   "ingressi_uscite": [
     {
-      "classe": "2D",
+      "classe": "2C",
       "ingresso": "9.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "4N",
+      "classe": "1E",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5I",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "4I",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "3G",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "5F",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1H",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "IORIO post 3h",
-      "aula": ""
-    },
-    {
-      "classe": "3F",
-      "ingresso": "",
-      "uscita": "12.10",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "5C",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1G",
-      "ingresso": "",
-      "uscita": "12.10",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "4D",
+      "classe": "1A",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
@@ -75,126 +33,78 @@
   ],
   "sostituzioni": [
     {
-      "classe": "1M",
-      "ora": "2",
-      "aula": "128",
-      "docente": "FERRARA"
-    },
-    {
-      "classe": "2C",
-      "ora": "3",
-      "aula": "128",
-      "docente": "GALLO"
-    },
-    {
-      "classe": "2B",
+      "classe": "3B",
       "ora": "4",
-      "aula": "228",
-      "docente": "GALLO"
-    },
-    {
-      "classe": "2N",
-      "ora": "5",
-      "aula": "102",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "5L",
-      "ora": "6",
-      "aula": "126",
-      "docente": "ROMANO"
-    },
-    {
-      "classe": "1H",
-      "ora": "4",
-      "aula": "ECDL",
-      "docente": "PETRUCCI"
-    },
-    {
-      "classe": "1C",
-      "ora": "2",
-      "aula": "LINUX",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "1D",
-      "ora": "4",
-      "aula": "LINUX",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "OLIMPIADI",
-      "ora": "5",
-      "aula": "205",
-      "docente": "MALLONI"
-    },
-    {
-      "classe": "OLIMPIADI",
-      "ora": "5",
-      "aula": "218",
+      "aula": "122",
       "docente": "MOSCARELLI"
     },
     {
-      "classe": "OLIMPIADI",
-      "ora": "5/6",
-      "aula": "225",
-      "docente": "GALLO"
+      "classe": "3B",
+      "ora": "5",
+      "aula": "122",
+      "docente": "AZZARITA"
     },
     {
-      "classe": "OLIMPIADI",
-      "ora": "6",
-      "aula": "205",
-      "docente": "DELLA VENTURA"
+      "classe": "2H",
+      "ora": "3",
+      "aula": "113",
+      "docente": "DE RUVO"
     },
     {
-      "classe": "OLIMPIADI",
-      "ora": "6",
-      "aula": "218",
-      "docente": "GIAMMEI"
+      "classe": "1I",
+      "ora": "4",
+      "aula": "113",
+      "docente": "AZZARITA"
+    },
+    {
+      "classe": "STUDIO ASSISTITO",
+      "ora": "4",
+      "aula": "114",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "4I",
+      "ora": "5",
+      "aula": "223",
+      "docente": "PETRUCCI"
+    },
+    {
+      "classe": "3H",
+      "ora": "4",
+      "aula": "112",
+      "docente": "SERPICO (5A)"
+    },
+    {
+      "classe": "4C",
+      "ora": "3",
+      "aula": "LINUX",
+      "docente": "SPOLETI"
     }
   ],
   "cambi_aula": [
     {
-      "ora": "2",
-      "classe": "1H",
-      "aula": "013",
-      "docente": ""
-    },
-    {
       "ora": "5",
-      "classe": "1B",
-      "aula": "120",
+      "classe": "2G",
+      "aula": "224",
       "docente": ""
     },
     {
-      "ora": "5",
-      "classe": "3H",
-      "aula": "113",
+      "ora": "6",
+      "classe": "3B",
+      "aula": "224",
       "docente": ""
     },
     {
-      "ora": "3-4",
-      "classe": "4A",
-      "aula": "112",
-      "docente": ""
-    },
-    {
-      "ora": "3",
-      "classe": "2D",
-      "aula": "227",
-      "docente": ""
-    },
-    {
-      "ora": "2/3",
+      "ora": "6",
       "classe": "5C",
-      "aula": "217",
-      "docente": "MOSER/SESTITO"
+      "aula": "CHI",
+      "docente": ""
     },
     {
-      "ora": "3",
-      "classe": "4F",
-      "aula": "222",
-      "docente": "REPOLE"
+      "ora": "6",
+      "classe": "3L",
+      "aula": "204",
+      "docente": ""
     }
   ]
 }
