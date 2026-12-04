@@ -79,6 +79,12 @@
       "ora": "3",
       "aula": "LINUX",
       "docente": "SPOLETI"
+    },
+    {
+      "classe": "1L",
+      "ora": "2",
+      "aula": "014",
+      "docente": "FORCELLINO"
     }
   ],
   "cambi_aula": [
