@@ -105,6 +105,12 @@
       "ora": "4",
       "aula": "208",
       "docente": "MOSCARELLI"
+    },
+    {
+      "classe": "2G",
+      "ora": "5",
+      "aula": "224",
+      "docente": "PUSIC"
     }
   ],
   "cambi_aula": [
