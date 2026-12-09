@@ -25,7 +25,7 @@
     },
     {
       "classe": "5H",
-      "ingresso": "",
+      "ingresso": "9.10",
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
@@ -38,14 +38,34 @@
       "aula": ""
     },
     {
+      "classe": "3A",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "TIBALDI ant 3h",
+      "aula": "221"
+    },
+    {
       "classe": "4H",
       "ingresso": "",
-      "uscita": "12.10",
+      "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "1L",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "CASTALDO ant 3h",
+      "aula": "128"
     }
   ],
   "sostituzioni": [
+    {
+      "classe": "4I",
+      "ora": "5-6",
+      "aula": "205",
+      "docente": "BUSA'"
+    },
     {
       "classe": "2G",
       "ora": "5",
@@ -53,16 +73,34 @@
       "docente": "FATTORUSO"
     },
     {
-      "classe": "1F",
-      "ora": "1",
+      "classe": "5A",
+      "ora": "5",
       "aula": "212",
-      "docente": "MARONE"
+      "docente": ""
     },
     {
-      "classe": "5F",
-      "ora": "2",
+      "classe": "STUDIO ASS",
+      "ora": "5",
+      "aula": "104",
+      "docente": "MARTONE (REC)"
+    },
+    {
+      "classe": "3A",
+      "ora": "4",
+      "aula": "221",
+      "docente": "SCACCIA"
+    },
+    {
+      "classe": "2N",
+      "ora": "4",
       "aula": "212",
-      "docente": "AZZARITA"
+      "docente": "BARBATO  (REC)"
+    },
+    {
+      "classe": "5C",
+      "ora": "4",
+      "aula": "217",
+      "docente": "CASTRONUOVO"
     },
     {
       "classe": "3F",
@@ -73,20 +111,50 @@
     {
       "classe": "3B",
       "ora": "3",
-      "aula": "",
+      "aula": "108",
       "docente": "CASCONE"
     },
     {
       "classe": "3A",
       "ora": "3",
       "aula": "221",
+      "docente": "TIBALDI ant"
+    },
+    {
+      "classe": "5D",
+      "ora": "3",
+      "aula": "206",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "1I",
+      "ora": "3",
+      "aula": "220",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "4A",
+      "ora": "3",
+      "aula": "214",
+      "docente": "SERPICO ant"
+    },
+    {
+      "classe": "1C",
+      "ora": "3",
+      "aula": "106",
       "docente": "ZAMMATARO"
     },
     {
-      "classe": "3A",
-      "ora": "4",
-      "aula": "221",
-      "docente": "SCACCIA"
+      "classe": "1L (no IRC)",
+      "ora": "3",
+      "aula": "107",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "5F",
+      "ora": "2",
+      "aula": "212",
+      "docente": ""
     },
     {
       "classe": "2H",
@@ -95,10 +163,40 @@
       "docente": "FATTORUSO"
     },
     {
-      "classe": "5D",
-      "ora": "3",
-      "aula": "206",
-      "docente": "FATTORUSO"
+      "classe": "3A",
+      "ora": "2",
+      "aula": "214",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "1C",
+      "ora": "2",
+      "aula": "106",
+      "docente": "AZZARITA"
+    },
+    {
+      "classe": "3H",
+      "ora": "2",
+      "aula": "217",
+      "docente": "TORTI (REC)"
+    },
+    {
+      "classe": "1F",
+      "ora": "1",
+      "aula": "212",
+      "docente": "MARONE"
+    },
+    {
+      "classe": "4C",
+      "ora": "1",
+      "aula": "218",
+      "docente": "FORCELINO"
+    },
+    {
+      "classe": "2C",
+      "ora": "1",
+      "aula": "110",
+      "docente": "POCCI"
     }
   ],
   "cambi_aula": [
