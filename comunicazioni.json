@@ -1,9 +1,93 @@
 {
   "data": "10/12/2026",
-  "giorno_settimana": 3,
+  "giorno_settimana": 4,
   "ingressi_uscite": [
     {
-      "classe": "3E",
+      "classe": "1G",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4G",
+      "ingresso": "9.10",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4C",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3F",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2F",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3B",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2H",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2L",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "1D",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5C",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2A",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3L",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2I",
       "ingresso": "9.10",
       "uscita": "",
       "sostituzione": "",
@@ -12,131 +96,129 @@
     {
       "classe": "1I",
       "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1F",
-      "ingresso": "",
       "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "2H",
+      "classe": "4L",
       "ingresso": "",
       "uscita": "13.05",
-      "sostituzione": "CERCIELLO ant 5h",
-      "aula": "201"
+      "sostituzione": "CHIRICHIELLO ant. in 2h",
+      "aula": "204"
     },
     {
-      "classe": "1H",
-      "ingresso": "",
-      "uscita": "12.10",
+      "classe": "5E",
+      "ingresso": "9.10",
+      "uscita": "",
       "sostituzione": "",
       "aula": ""
-    },
-    {
-      "classe": "5F",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "ANTICIPA MARTINELLI IN 4 H",
-      "aula": "206"
     }
   ],
   "sostituzioni": [
     {
-      "classe": "4E",
-      "ora": "5",
-      "aula": "206",
-      "docente": "ABENANTE"
+      "classe": "2G",
+      "ora": "2",
+      "aula": "207",
+      "docente": "DONNADIO (3F)"
     },
     {
-      "classe": "5F",
-      "ora": "4",
+      "classe": "3G",
+      "ora": "3",
       "aula": "206",
-      "docente": "PETRUCCI"
+      "docente": "SPOLETI"
+    },
+    {
+      "classe": "1B",
+      "ora": "2",
+      "aula": "213",
+      "docente": "ROCCAMO"
+    },
+    {
+      "classe": "1F",
+      "ora": "1/2",
+      "aula": "122",
+      "docente": "MARONE"
+    },
+    {
+      "classe": "5G",
+      "ora": "2",
+      "aula": "119",
+      "docente": "BABUDRI (E)"
+    },
+    {
+      "classe": "2D",
+      "ora": "2",
+      "aula": "206",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "3C",
+      "ora": "2",
+      "aula": "CHI",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "3D",
+      "ora": "3",
+      "aula": "204",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "3D",
+      "ora": "4",
+      "aula": "CHI",
+      "docente": "ZAMMATARO"
+    },
+    {
+      "classe": "3L",
+      "ora": "3",
+      "aula": "107",
+      "docente": "DIONISI"
+    },
+    {
+      "classe": "1L",
+      "ora": "2",
+      "aula": "014",
+      "docente": "CHIARABINI (rec)"
+    },
+    {
+      "classe": "4N",
+      "ora": "3",
+      "aula": "014",
+      "docente": "DE RUVO"
+    },
+    {
+      "classe": "5L",
+      "ora": "4",
+      "aula": "014",
+      "docente": "AZZARITA"
+    },
+    {
+      "classe": "1M",
+      "ora": "2",
+      "aula": "205",
+      "docente": "REGA"
+    },
+    {
+      "classe": "1H",
+      "ora": "3",
+      "aula": "205",
+      "docente": "FATTORUSO"
     },
     {
       "classe": "4I",
       "ora": "4",
       "aula": "205",
       "docente": "BUSA'"
-    },
-    {
-      "classe": "5G",
-      "ora": "4",
-      "aula": "122",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "2F",
-      "ora": "4",
-      "aula": "212",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "5C",
-      "ora": "4",
-      "aula": "213",
-      "docente": "MARONE"
-    },
-    {
-      "classe": "4F",
-      "ora": "3",
-      "aula": "CHI",
-      "docente": "ERBAGGIO"
-    },
-    {
-      "classe": "1I",
-      "ora": "3",
-      "aula": "205",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "4F",
-      "ora": "2",
-      "aula": "204",
-      "docente": "DE RUVO"
-    },
-    {
-      "classe": "3L",
-      "ora": "2",
-      "aula": "014",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "5E",
-      "ora": "2",
-      "aula": "222",
-      "docente": "DAMIANI"
-    },
-    {
-      "classe": "2L",
-      "ora": "1",
-      "aula": "014",
-      "docente": "FATTORUSO"
     }
   ],
   "cambi_aula": [
     {
-      "ora": "1/2",
-      "classe": "1C+3C(parte)",
-      "aula": "A.M.",
-      "docente": "LATINI"
-    },
-    {
-      "ora": "2",
-      "classe": "4I",
-      "aula": "106",
-      "docente": ""
-    },
-    {
-      "ora": "1",
-      "classe": "1D",
-      "aula": "215",
-      "docente": ""
+      "ora": "3",
+      "classe": "2I",
+      "aula": "114",
+      "docente": "CASCONE"
     }
   ]
 }
