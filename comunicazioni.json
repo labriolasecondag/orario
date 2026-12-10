@@ -36,6 +36,13 @@
       "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "5F",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "ANTICIPA MARTINELLI IN 4 H",
+      "aula": "206"
     }
   ],
   "sostituzioni": [
@@ -103,7 +110,7 @@
       "classe": "5E",
       "ora": "2",
       "aula": "222",
-      "docente": "FERRARA"
+      "docente": "DAMIANI"
     },
     {
       "classe": "2L",
