@@ -22,20 +22,28 @@
       "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "2H",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "CERCIELLO ant 5h",
+      "aula": "201"
+    },
+    {
+      "classe": "1H",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
     {
-      "classe": "4F",
-      "ora": "2",
-      "aula": "204",
-      "docente": "FERRARA"
-    },
-    {
-      "classe": "4F",
-      "ora": "3",
-      "aula": "CHI",
-      "docente": "ERBAGGIO"
+      "classe": "4E",
+      "ora": "5",
+      "aula": "206",
+      "docente": "ABENANTE"
     },
     {
       "classe": "5F",
@@ -44,28 +52,10 @@
       "docente": "PETRUCCI"
     },
     {
-      "classe": "4E",
-      "ora": "5",
-      "aula": "206",
-      "docente": "ABENANTE"
-    },
-    {
-      "classe": "1I",
-      "ora": "3",
-      "aula": "205",
-      "docente": "FATTORUSO"
-    },
-    {
       "classe": "4I",
       "ora": "4",
       "aula": "205",
       "docente": "BUSA'"
-    },
-    {
-      "classe": "1H",
-      "ora": "5",
-      "aula": "CHI",
-      "docente": "SABATINO"
     },
     {
       "classe": "5G",
@@ -77,7 +67,49 @@
       "classe": "2F",
       "ora": "4",
       "aula": "212",
-      "docente": ""
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "5C",
+      "ora": "4",
+      "aula": "213",
+      "docente": "MARONE"
+    },
+    {
+      "classe": "4F",
+      "ora": "3",
+      "aula": "CHI",
+      "docente": "ERBAGGIO"
+    },
+    {
+      "classe": "1I",
+      "ora": "3",
+      "aula": "205",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "4F",
+      "ora": "2",
+      "aula": "204",
+      "docente": "DE RUVO"
+    },
+    {
+      "classe": "3L",
+      "ora": "2",
+      "aula": "014",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "5E",
+      "ora": "2",
+      "aula": "222",
+      "docente": "FERRARA"
+    },
+    {
+      "classe": "2L",
+      "ora": "1",
+      "aula": "014",
+      "docente": "FATTORUSO"
     }
   ],
   "cambi_aula": [
@@ -91,6 +123,12 @@
       "ora": "2",
       "classe": "4I",
       "aula": "106",
+      "docente": ""
+    },
+    {
+      "ora": "1",
+      "classe": "1D",
+      "aula": "215",
       "docente": ""
     }
   ]
