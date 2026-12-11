@@ -46,7 +46,7 @@
     },
     {
       "classe": "2H",
-      "ingresso": "9.10",
+      "ingresso": "10.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
@@ -117,10 +117,28 @@
   ],
   "sostituzioni": [
     {
-      "classe": "2G",
-      "ora": "2",
-      "aula": "207",
-      "docente": "DONNADIO (3F)"
+      "classe": "3D",
+      "ora": "4",
+      "aula": "CHI",
+      "docente": "ZAMMATARO"
+    },
+    {
+      "classe": "5L",
+      "ora": "4",
+      "aula": "014",
+      "docente": "AZZARITA"
+    },
+    {
+      "classe": "4I",
+      "ora": "4",
+      "aula": "205",
+      "docente": "BUSA'"
+    },
+    {
+      "classe": "5H",
+      "ora": "4",
+      "aula": "217",
+      "docente": "SPALLIERO"
     },
     {
       "classe": "3G",
@@ -129,16 +147,46 @@
       "docente": "SPOLETI"
     },
     {
+      "classe": "3D",
+      "ora": "3",
+      "aula": "204",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "3L",
+      "ora": "3",
+      "aula": "107",
+      "docente": "DIONISI"
+    },
+    {
+      "classe": "4N",
+      "ora": "3",
+      "aula": "014",
+      "docente": "DE RUVO"
+    },
+    {
+      "classe": "1H",
+      "ora": "3",
+      "aula": "205",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "5C",
+      "ora": "3",
+      "aula": "217",
+      "docente": "CASTRONUOVO"
+    },
+    {
+      "classe": "2G",
+      "ora": "2",
+      "aula": "207",
+      "docente": "DONNADIO (3F)"
+    },
+    {
       "classe": "1B",
       "ora": "2",
       "aula": "213",
       "docente": "ROCCAMO"
-    },
-    {
-      "classe": "1F",
-      "ora": "1/2",
-      "aula": "122",
-      "docente": "MARONE"
     },
     {
       "classe": "5G",
@@ -159,40 +207,10 @@
       "docente": "FATTORUSO"
     },
     {
-      "classe": "3D",
-      "ora": "3",
-      "aula": "204",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "3D",
-      "ora": "4",
-      "aula": "CHI",
-      "docente": "ZAMMATARO"
-    },
-    {
-      "classe": "3L",
-      "ora": "3",
-      "aula": "107",
-      "docente": "DIONISI"
-    },
-    {
       "classe": "1L",
       "ora": "2",
       "aula": "014",
-      "docente": "CHIARABINI (rec)"
-    },
-    {
-      "classe": "4N",
-      "ora": "3",
-      "aula": "014",
-      "docente": "DE RUVO"
-    },
-    {
-      "classe": "5L",
-      "ora": "4",
-      "aula": "014",
-      "docente": "AZZARITA"
+      "docente": ""
     },
     {
       "classe": "1M",
@@ -201,16 +219,16 @@
       "docente": "REGA"
     },
     {
-      "classe": "1H",
-      "ora": "3",
-      "aula": "205",
-      "docente": "FATTORUSO"
+      "classe": "1F",
+      "ora": "1/2",
+      "aula": "122",
+      "docente": "MARONE"
     },
     {
-      "classe": "4I",
-      "ora": "4",
-      "aula": "205",
-      "docente": "BUSA'"
+      "classe": "4H",
+      "ora": "1",
+      "aula": "217",
+      "docente": "ROCCAMO"
     }
   ],
   "cambi_aula": [
@@ -219,6 +237,12 @@
       "classe": "2I",
       "aula": "114",
       "docente": "CASCONE"
+    },
+    {
+      "ora": "1-2",
+      "classe": "4I",
+      "aula": "201",
+      "docente": ""
     }
   ]
 }
