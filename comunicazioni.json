@@ -103,7 +103,7 @@
     {
       "classe": "4L",
       "ingresso": "",
-      "uscita": "13.05",
+      "uscita": "13.00 necessaria nuova spunta autorizzazione per avvenutarettifica",
       "sostituzione": "CHIRICHIELLO ant. in 2h",
       "aula": "204"
     },
@@ -229,6 +229,12 @@
       "ora": "1",
       "aula": "217",
       "docente": "ROCCAMO"
+    },
+    {
+      "classe": "3L",
+      "ora": "4",
+      "aula": "107",
+      "docente": "MOSCARELLI"
     }
   ],
   "cambi_aula": [
