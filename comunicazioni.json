@@ -1,101 +1,75 @@
 {
   "data": "14/12/2026",
-  "giorno_settimana": 0,
+  "giorno_settimana": 1,
   "ingressi_uscite": [
     {
-      "classe": "4E",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "4G",
+      "classe": "4C",
       "ingresso": "10.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "4A",
+      "classe": "2H",
+      "ingresso": "9.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5H",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "3H",
+      "classe": "4H",
       "ingresso": "9.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "5I",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "2I",
-      "ingresso": "",
-      "uscita": "12.10 errore materiale lezioni regolari",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "2L",
+      "classe": "5B",
       "ingresso": "10.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "1I",
+      "classe": "5A",
       "ingresso": "",
-      "uscita": "11.00",
+      "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "5G",
-      "ingresso": "",
-      "uscita": "13.05",
+      "classe": "3L",
+      "ingresso": "9.10",
+      "uscita": "",
       "sostituzione": "",
       "aula": ""
     }
   ],
   "sostituzioni": [
     {
-      "classe": "3D",
-      "ora": "5",
-      "aula": "",
-      "docente": "FORTE"
-    },
-    {
-      "classe": "2E",
+      "classe": "STUDIO ASSISTITO",
       "ora": "3",
-      "aula": "206",
-      "docente": "MALLONI"
+      "aula": "104",
+      "docente": "FORCELLINO"
     },
     {
-      "classe": "5G",
-      "ora": "3",
-      "aula": "127",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "5G",
+      "classe": "2N",
       "ora": "4",
-      "aula": "127",
-      "docente": "PETRUCCI"
+      "aula": "126",
+      "docente": "SCACCIA"
     },
     {
-      "classe": "5H",
-      "ora": "5",
-      "aula": "127",
-      "docente": "SPALLIERO"
+      "classe": "5E",
+      "ora": "2",
+      "aula": "",
+      "docente": "AZZARITA"
     },
     {
       "classe": "1H",
@@ -104,60 +78,72 @@
       "docente": "DIONISI"
     },
     {
-      "classe": "1G",
+      "classe": "3H",
       "ora": "3",
-      "aula": "213",
-      "docente": "FORCELLINO"
+      "aula": "217",
+      "docente": "GALLO"
     },
     {
-      "classe": "1M",
+      "classe": "4H",
+      "ora": "5",
+      "aula": "217",
+      "docente": "ROCCAMO"
+    },
+    {
+      "classe": "2C",
+      "ora": "3",
+      "aula": "118",
+      "docente": "LAUDANI"
+    },
+    {
+      "classe": "5A",
       "ora": "4",
-      "aula": "212",
+      "aula": "122",
+      "docente": "VECCHIOTTI"
+    },
+    {
+      "classe": "3B",
+      "ora": "3",
+      "aula": "107",
+      "docente": "LAUDANI"
+    },
+    {
+      "classe": "2L",
+      "ora": "2",
+      "aula": "",
+      "docente": "GALLO"
+    },
+    {
+      "classe": "1L",
+      "ora": "3",
+      "aula": "",
       "docente": "GUIDA"
     },
     {
-      "classe": "4G",
+      "classe": "1M",
       "ora": "5",
-      "aula": "207",
-      "docente": "FATTORUSO"
+      "aula": "",
+      "docente": "REGA"
     }
   ],
   "cambi_aula": [
     {
-      "ora": "5",
+      "ora": "4",
       "classe": "4G",
       "aula": "207",
       "docente": ""
     },
     {
-      "ora": "5",
-      "classe": "5G",
-      "aula": "212",
-      "docente": ""
-    },
-    {
-      "ora": "1-4",
-      "classe": "5G",
-      "aula": "013",
-      "docente": ""
-    },
-    {
-      "ora": "1",
-      "classe": "1E",
-      "aula": "116",
-      "docente": ""
-    },
-    {
-      "ora": "2/3",
-      "classe": "2C",
-      "aula": "218",
-      "docente": ""
-    },
-    {
       "ora": "4",
-      "classe": "1C",
-      "aula": "125",
+      "classe": "3A",
+      "aula": "222",
       "docente": ""
+    },
+    {
+      "ora": "3",
+      "classe": "3D (TUTTA)",
+      "aula": "129",
+      "docente": "Lunetta (Progetto GET)"
     }
   ]
 }
