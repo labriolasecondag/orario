@@ -50,6 +50,13 @@
       "uscita": "",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "3B",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "LOMBARDO ant. in 2h",
+      "aula": "121"
     }
   ],
   "sostituzioni": [
@@ -63,12 +70,12 @@
       "classe": "2N",
       "ora": "4",
       "aula": "126",
-      "docente": "SCACCIA"
+      "docente": "TIBALDI"
     },
     {
       "classe": "5E",
       "ora": "2",
-      "aula": "",
+      "aula": "214",
       "docente": "AZZARITA"
     },
     {
@@ -81,7 +88,7 @@
       "classe": "3H",
       "ora": "3",
       "aula": "217",
-      "docente": "GALLO"
+      "docente": "SCACCIA"
     },
     {
       "classe": "4H",
@@ -110,20 +117,44 @@
     {
       "classe": "2L",
       "ora": "2",
-      "aula": "",
-      "docente": "GALLO"
+      "aula": "LINUX",
+      "docente": "FATTORUSO"
     },
     {
       "classe": "1L",
       "ora": "3",
-      "aula": "",
+      "aula": "LINUX",
       "docente": "GUIDA"
     },
     {
       "classe": "1M",
       "ora": "5",
-      "aula": "",
+      "aula": "ECDL",
       "docente": "REGA"
+    },
+    {
+      "classe": "2A",
+      "ora": "4",
+      "aula": "114",
+      "docente": "AZZARITA"
+    },
+    {
+      "classe": "5H",
+      "ora": "4",
+      "aula": "228",
+      "docente": "LAUDANI"
+    },
+    {
+      "classe": "2L",
+      "ora": "4",
+      "aula": "212",
+      "docente": "SERPICO (4A)"
+    },
+    {
+      "classe": "3B",
+      "ora": "4",
+      "aula": "107",
+      "docente": "FORCELLINO"
     }
   ],
   "cambi_aula": [
@@ -144,6 +175,48 @@
       "classe": "3D (TUTTA)",
       "aula": "129",
       "docente": "Lunetta (Progetto GET)"
+    },
+    {
+      "ora": "3",
+      "classe": "4D+4H",
+      "aula": "A.M.",
+      "docente": ""
+    },
+    {
+      "ora": "1/5",
+      "classe": "5G",
+      "aula": "013",
+      "docente": ""
+    },
+    {
+      "ora": "1",
+      "classe": "2B",
+      "aula": "221",
+      "docente": ""
+    },
+    {
+      "ora": "2",
+      "classe": "1A",
+      "aula": "221",
+      "docente": ""
+    },
+    {
+      "ora": "3",
+      "classe": "2G",
+      "aula": "218",
+      "docente": ""
+    },
+    {
+      "ora": "4",
+      "classe": "1G",
+      "aula": "116",
+      "docente": ""
+    },
+    {
+      "ora": "5",
+      "classe": "1C",
+      "aula": "116",
+      "docente": ""
     }
   ]
 }
