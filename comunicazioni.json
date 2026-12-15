@@ -57,6 +57,13 @@
       "uscita": "13.05",
       "sostituzione": "LOMBARDO ant. in 2h",
       "aula": "121"
+    },
+    {
+      "classe": "3C",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
@@ -100,13 +107,13 @@
       "classe": "2C",
       "ora": "3",
       "aula": "118",
-      "docente": "LAUDANI"
+      "docente": "BARBATO"
     },
     {
       "classe": "5A",
       "ora": "4",
       "aula": "122",
-      "docente": "VECCHIOTTI"
+      "docente": ""
     },
     {
       "classe": "3B",
@@ -130,7 +137,7 @@
       "classe": "1M",
       "ora": "5",
       "aula": "ECDL",
-      "docente": "REGA"
+      "docente": "AZZARITA"
     },
     {
       "classe": "2A",
@@ -142,7 +149,7 @@
       "classe": "5H",
       "ora": "4",
       "aula": "228",
-      "docente": "LAUDANI"
+      "docente": ""
     },
     {
       "classe": "2L",
@@ -155,6 +162,12 @@
       "ora": "4",
       "aula": "107",
       "docente": "FORCELLINO"
+    },
+    {
+      "classe": "2L",
+      "ora": "4",
+      "aula": "212",
+      "docente": "LAUDANI"
     }
   ],
   "cambi_aula": [
