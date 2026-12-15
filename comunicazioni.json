@@ -54,12 +54,19 @@
     {
       "classe": "3B",
       "ingresso": "",
-      "uscita": "13.05",
+      "uscita": "11.00",
       "sostituzione": "LOMBARDO ant. in 2h",
       "aula": "121"
     },
     {
       "classe": "3C",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "1D",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
@@ -113,7 +120,7 @@
       "classe": "5A",
       "ora": "4",
       "aula": "122",
-      "docente": ""
+      "docente": "VECCHIOTTI"
     },
     {
       "classe": "3B",
@@ -149,7 +156,7 @@
       "classe": "5H",
       "ora": "4",
       "aula": "228",
-      "docente": ""
+      "docente": "FORCELLINO"
     },
     {
       "classe": "2L",
@@ -158,10 +165,10 @@
       "docente": "SERPICO (4A)"
     },
     {
-      "classe": "3B",
-      "ora": "4",
-      "aula": "107",
-      "docente": "FORCELLINO"
+      "classe": "3F",
+      "ora": "3",
+      "aula": "105",
+      "docente": "PUSIC"
     },
     {
       "classe": "2L",
