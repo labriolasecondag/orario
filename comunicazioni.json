@@ -45,12 +45,6 @@
       "docente": "FATTORUSO"
     },
     {
-      "classe": "5C",
-      "ora": "4",
-      "aula": "217",
-      "docente": "BARTOCCI"
-    },
-    {
       "classe": "1F",
       "ora": "1",
       "aula": "212",
@@ -73,6 +67,18 @@
       "ora": "4",
       "aula": "106",
       "docente": "FORCELLINO"
+    },
+    {
+      "classe": "3D",
+      "ora": "2-3",
+      "aula": "218",
+      "docente": "GRANIERO"
+    },
+    {
+      "classe": "3L",
+      "ora": "4-5",
+      "aula": "218",
+      "docente": "FRANCESCHELLI"
     }
   ],
   "cambi_aula": [
@@ -120,7 +126,7 @@
     },
     {
       "ora": "3",
-      "classe": "3C",
+      "classe": "2C",
       "aula": "116",
       "docente": ""
     },
@@ -128,6 +134,12 @@
       "ora": "4",
       "classe": "2A",
       "aula": "220",
+      "docente": ""
+    },
+    {
+      "ora": "ORE 10.10 - 17.00",
+      "classe": "3G-3N",
+      "aula": "AULA MAGNA",
       "docente": ""
     }
   ]
