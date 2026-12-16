@@ -1,72 +1,16 @@
 {
-  "data": "15/12/2026",
-  "giorno_settimana": 1,
+  "data": "16/12/2026",
+  "giorno_settimana": 2,
   "ingressi_uscite": [
     {
-      "classe": "4C",
-      "ingresso": "10.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "2H",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "5H",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
       "classe": "4H",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "5B",
-      "ingresso": "10.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "5A",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "3L",
-      "ingresso": "9.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "3B",
-      "ingresso": "",
-      "uscita": "11.00",
-      "sostituzione": "LOMBARDO ant. in 2h",
-      "aula": "121"
-    },
-    {
-      "classe": "3C",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1D",
+      "classe": "1L",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
@@ -75,167 +19,71 @@
   ],
   "sostituzioni": [
     {
-      "classe": "STUDIO ASSISTITO",
-      "ora": "3",
-      "aula": "104",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "2N",
-      "ora": "4",
-      "aula": "126",
-      "docente": "TIBALDI"
-    },
-    {
-      "classe": "5E",
-      "ora": "2",
-      "aula": "214",
-      "docente": "AZZARITA"
-    },
-    {
-      "classe": "1H",
-      "ora": "2",
+      "classe": "5H",
+      "ora": "1",
       "aula": "217",
-      "docente": "DIONISI"
+      "docente": "D'AUSILIO"
     },
     {
       "classe": "3H",
-      "ora": "3",
-      "aula": "217",
-      "docente": "SCACCIA"
-    },
-    {
-      "classe": "4H",
-      "ora": "5",
-      "aula": "217",
-      "docente": "ROCCAMO"
-    },
-    {
-      "classe": "2C",
-      "ora": "3",
-      "aula": "118",
-      "docente": "BARBATO"
-    },
-    {
-      "classe": "5A",
-      "ora": "4",
-      "aula": "122",
-      "docente": "VECCHIOTTI"
-    },
-    {
-      "classe": "3B",
-      "ora": "3",
-      "aula": "107",
-      "docente": "LAUDANI"
-    },
-    {
-      "classe": "2L",
       "ora": "2",
-      "aula": "LINUX",
+      "aula": "217",
       "docente": "FATTORUSO"
     },
     {
-      "classe": "1L",
-      "ora": "3",
-      "aula": "LINUX",
-      "docente": "GUIDA"
-    },
-    {
-      "classe": "1M",
-      "ora": "5",
-      "aula": "ECDL",
-      "docente": "AZZARITA"
-    },
-    {
-      "classe": "2A",
+      "classe": "5C",
       "ora": "4",
-      "aula": "114",
-      "docente": "AZZARITA"
+      "aula": "217",
+      "docente": "BARTOCCI"
     },
     {
-      "classe": "5H",
-      "ora": "4",
-      "aula": "228",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "2L",
-      "ora": "4",
+      "classe": "1F",
+      "ora": "1",
       "aula": "212",
-      "docente": "SERPICO (4A)"
+      "docente": "MARONE"
+    },
+    {
+      "classe": "5F",
+      "ora": "2",
+      "aula": "212",
+      "docente": "AZZARITA"
     },
     {
       "classe": "3F",
       "ora": "3",
-      "aula": "105",
-      "docente": "PUSIC"
-    },
-    {
-      "classe": "2L",
-      "ora": "4",
       "aula": "212",
-      "docente": "LAUDANI"
+      "docente": "CASCONE"
     }
   ],
   "cambi_aula": [
     {
-      "ora": "4",
-      "classe": "4G",
-      "aula": "207",
-      "docente": ""
-    },
-    {
-      "ora": "4",
-      "classe": "3A",
-      "aula": "222",
+      "ora": "2",
+      "classe": "4I",
+      "aula": "204",
       "docente": ""
     },
     {
       "ora": "3",
-      "classe": "3D (TUTTA)",
-      "aula": "129",
-      "docente": "Lunetta (Progetto GET)"
-    },
-    {
-      "ora": "3",
-      "classe": "4D+4H",
-      "aula": "A.M.",
+      "classe": "3I",
+      "aula": "220",
       "docente": ""
     },
     {
-      "ora": "1/5",
+      "ora": "4",
+      "classe": "4A",
+      "aula": "223",
+      "docente": ""
+    },
+    {
+      "ora": "5/6",
+      "classe": "4C",
+      "aula": "127",
+      "docente": ""
+    },
+    {
+      "ora": "1/4",
       "classe": "5G",
       "aula": "013",
-      "docente": ""
-    },
-    {
-      "ora": "1",
-      "classe": "2B",
-      "aula": "221",
-      "docente": ""
-    },
-    {
-      "ora": "2",
-      "classe": "1A",
-      "aula": "221",
-      "docente": ""
-    },
-    {
-      "ora": "3",
-      "classe": "2G",
-      "aula": "218",
-      "docente": ""
-    },
-    {
-      "ora": "4",
-      "classe": "1G",
-      "aula": "116",
-      "docente": ""
-    },
-    {
-      "ora": "5",
-      "classe": "1C",
-      "aula": "116",
       "docente": ""
     }
   ]
