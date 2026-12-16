@@ -15,6 +15,20 @@
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "1I",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3B",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
@@ -53,6 +67,12 @@
       "ora": "3",
       "aula": "212",
       "docente": "CASCONE"
+    },
+    {
+      "classe": "3F",
+      "ora": "4",
+      "aula": "106",
+      "docente": "FORCELLINO"
     }
   ],
   "cambi_aula": [
@@ -84,6 +104,30 @@
       "ora": "1/4",
       "classe": "5G",
       "aula": "013",
+      "docente": ""
+    },
+    {
+      "ora": "1",
+      "classe": "2L",
+      "aula": "226",
+      "docente": ""
+    },
+    {
+      "ora": "2",
+      "classe": "2D",
+      "aula": "226",
+      "docente": ""
+    },
+    {
+      "ora": "3",
+      "classe": "3C",
+      "aula": "116",
+      "docente": ""
+    },
+    {
+      "ora": "4",
+      "classe": "2A",
+      "aula": "220",
       "docente": ""
     }
   ]
