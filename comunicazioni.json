@@ -12,7 +12,7 @@
     {
       "classe": "1H",
       "ingresso": "",
-      "uscita": "13.05",
+      "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
     },
@@ -78,92 +78,28 @@
       "uscita": "USCITA REGOLARE ALLE 14.00",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "1M",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5B",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
     {
-      "classe": "5E",
-      "ora": "4",
-      "aula": "210",
-      "docente": "GUIDA"
-    },
-    {
-      "classe": "5E",
-      "ora": "5",
-      "aula": "210",
-      "docente": "CATALLI"
-    },
-    {
-      "classe": "3F",
-      "ora": "3",
-      "aula": "225",
-      "docente": "ERBAGGIO"
-    },
-    {
-      "classe": "5D",
-      "ora": "4",
-      "aula": "222",
-      "docente": "ROMANO"
-    },
-    {
-      "classe": "3H",
-      "ora": "5",
-      "aula": "225",
-      "docente": "MOSCARELLI"
-    },
-    {
-      "classe": "3I",
-      "ora": "3",
-      "aula": "211",
-      "docente": "CASCONE"
-    },
-    {
-      "classe": "5C",
-      "ora": "4",
-      "aula": "213",
-      "docente": "PETRUCCI"
-    },
-    {
-      "classe": "2H",
-      "ora": "5",
-      "aula": "111",
-      "docente": "CERCIELLO"
-    },
-    {
-      "classe": "1A",
-      "ora": "3",
-      "aula": "118",
-      "docente": "GALLO"
-    },
-    {
-      "classe": "3L",
-      "ora": "4-5",
-      "aula": "130",
-      "docente": "FRANCESCHELLI"
-    },
-    {
-      "classe": "5B",
-      "ora": "3",
-      "aula": "213",
-      "docente": "LOMBARDO (4B)"
-    },
-    {
-      "classe": "1B",
-      "ora": "4",
-      "aula": "106",
-      "docente": "BOVA (4F)"
-    },
-    {
       "classe": "2F",
-      "ora": "4",
-      "aula": "212",
-      "docente": "ANITORI (4I)"
-    },
-    {
-      "classe": "1F",
-      "ora": "5",
-      "aula": "212",
-      "docente": "MARONE"
+      "ora": "1",
+      "aula": "110",
+      "docente": "FATTORUSO"
     },
     {
       "classe": "1D",
@@ -172,10 +108,88 @@
       "docente": "REGA"
     },
     {
+      "classe": "5F",
+      "ora": "2",
+      "aula": "106",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "2C",
+      "ora": "2",
+      "aula": "110",
+      "docente": "POCCI"
+    },
+    {
+      "classe": "3F",
+      "ora": "3",
+      "aula": "225",
+      "docente": "ERBAGGIO"
+    },
+    {
+      "classe": "3I",
+      "ora": "3",
+      "aula": "211",
+      "docente": "CASCONE"
+    },
+    {
+      "classe": "1A",
+      "ora": "3",
+      "aula": "118",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "5B",
+      "ora": "3",
+      "aula": "213",
+      "docente": "LOMBARDO (4B)"
+    },
+    {
       "classe": "1D",
       "ora": "3",
       "aula": "FIS",
-      "docente": "REPOLE (4F)"
+      "docente": "GRANIERO"
+    },
+    {
+      "classe": "5F",
+      "ora": "3",
+      "aula": "106",
+      "docente": "TIBALDI (4I)"
+    },
+    {
+      "classe": "2C",
+      "ora": "3",
+      "aula": "110",
+      "docente": "PLASMATI (4A)"
+    },
+    {
+      "classe": "5E",
+      "ora": "4",
+      "aula": "210",
+      "docente": "GUIDA"
+    },
+    {
+      "classe": "5D",
+      "ora": "4",
+      "aula": "222",
+      "docente": "ROMANO"
+    },
+    {
+      "classe": "5C",
+      "ora": "4",
+      "aula": "213",
+      "docente": "PETRUCCI"
+    },
+    {
+      "classe": "1B",
+      "ora": "4",
+      "aula": "106",
+      "docente": "FORCELLINO"
+    },
+    {
+      "classe": "2F",
+      "ora": "4",
+      "aula": "212",
+      "docente": "MARASCO (4C)"
     },
     {
       "classe": "ST ASS",
@@ -184,28 +198,76 @@
       "docente": "FATTORUSO"
     },
     {
-      "classe": "2A",
-      "ora": "5",
-      "aula": "228",
-      "docente": "MARASCO (4C)"
-    },
-    {
       "classe": "2I",
       "ora": "4",
       "aula": "128",
       "docente": "ZANICHELLI (4E)"
     },
     {
-      "classe": "3I",
-      "ora": "5",
-      "aula": "128",
-      "docente": "REPOLE (4E)"
-    },
-    {
       "classe": "2D",
       "ora": "4",
       "aula": "126",
       "docente": "D'AIELLO (4B)"
+    },
+    {
+      "classe": "3L",
+      "ora": "4-5",
+      "aula": "130",
+      "docente": "FRANCESCHELLI"
+    },
+    {
+      "classe": "5E",
+      "ora": "5",
+      "aula": "210",
+      "docente": "CATALLI"
+    },
+    {
+      "classe": "3H",
+      "ora": "5",
+      "aula": "225",
+      "docente": "MOSCARELLI"
+    },
+    {
+      "classe": "2H",
+      "ora": "5",
+      "aula": "111",
+      "docente": "CERCIELLO"
+    },
+    {
+      "classe": "1F",
+      "ora": "5",
+      "aula": "212",
+      "docente": "MARONE"
+    },
+    {
+      "classe": "2A TUTTA",
+      "ora": "5",
+      "aula": "211",
+      "docente": "MARASCO (4C)"
+    },
+    {
+      "classe": "3I TUTTA",
+      "ora": "5",
+      "aula": "116",
+      "docente": "PETRONE"
+    },
+    {
+      "classe": "3C",
+      "ora": "5",
+      "aula": "104",
+      "docente": "REPOLE (4E)"
+    },
+    {
+      "classe": "1C",
+      "ora": "6",
+      "aula": "104",
+      "docente": "SORACI"
+    },
+    {
+      "classe": "1I",
+      "ora": "3",
+      "aula": "205",
+      "docente": "REPOLE (4F)"
     }
   ],
   "cambi_aula": [
@@ -222,6 +284,12 @@
       "docente": ""
     },
     {
+      "ora": "1",
+      "classe": "1D",
+      "aula": "213",
+      "docente": "TASSETTI"
+    },
+    {
       "ora": "5",
       "classe": "5A",
       "aula": "223",
@@ -231,6 +299,24 @@
       "ora": "4",
       "classe": "2C",
       "aula": "220",
+      "docente": ""
+    },
+    {
+      "ora": "2 - 4",
+      "classe": "5G",
+      "aula": "013",
+      "docente": ""
+    },
+    {
+      "ora": "3",
+      "classe": "1B",
+      "aula": "217",
+      "docente": ""
+    },
+    {
+      "ora": "4",
+      "classe": "1G",
+      "aula": "217",
       "docente": ""
     }
   ]
