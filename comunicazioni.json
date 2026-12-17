@@ -268,6 +268,12 @@
       "ora": "3",
       "aula": "205",
       "docente": "REPOLE (4F)"
+    },
+    {
+      "classe": "1C",
+      "ora": "2",
+      "aula": "LNX",
+      "docente": "BISCONTI (4A)"
     }
   ],
   "cambi_aula": [
@@ -317,6 +323,12 @@
       "ora": "4",
       "classe": "1G",
       "aula": "217",
+      "docente": ""
+    },
+    {
+      "ora": "1",
+      "classe": "1M",
+      "aula": "210",
       "docente": ""
     }
   ]
