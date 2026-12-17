@@ -12,7 +12,7 @@
     {
       "classe": "1H",
       "ingresso": "",
-      "uscita": "12.10",
+      "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
     },
@@ -92,6 +92,13 @@
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "5I",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
@@ -105,7 +112,7 @@
       "classe": "1D",
       "ora": "2",
       "aula": "105",
-      "docente": "REGA"
+      "docente": "TASSETTI"
     },
     {
       "classe": "5F",
@@ -123,7 +130,7 @@
       "classe": "3F",
       "ora": "3",
       "aula": "225",
-      "docente": "ERBAGGIO"
+      "docente": "FATTORUSO"
     },
     {
       "classe": "3I",
@@ -135,7 +142,7 @@
       "classe": "1A",
       "ora": "3",
       "aula": "118",
-      "docente": "FATTORUSO"
+      "docente": "ERBAGGIO"
     },
     {
       "classe": "5B",
@@ -273,7 +280,19 @@
       "classe": "1C",
       "ora": "2",
       "aula": "LNX",
-      "docente": "BISCONTI (4A)"
+      "docente": "DE RUVO"
+    },
+    {
+      "classe": "SA",
+      "ora": "2",
+      "aula": "215",
+      "docente": "FERRARA"
+    },
+    {
+      "classe": "1H",
+      "ora": "5",
+      "aula": "CHI",
+      "docente": "SABATINO"
     }
   ],
   "cambi_aula": [
@@ -329,6 +348,12 @@
       "ora": "1",
       "classe": "1M",
       "aula": "210",
+      "docente": ""
+    },
+    {
+      "ora": "5",
+      "classe": "2C",
+      "aula": "205",
       "docente": ""
     }
   ]
