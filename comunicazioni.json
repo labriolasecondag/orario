@@ -17,9 +17,16 @@
       "aula": ""
     },
     {
-      "classe": "1I",
-      "ingresso": "11.00",
+      "classe": "1F",
+      "ingresso": "10.10",
       "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "1I",
+      "ingresso": "",
+      "uscita": "11.00",
       "sostituzione": "",
       "aula": ""
     },
@@ -31,16 +38,23 @@
       "aula": "212"
     },
     {
-      "classe": "1F",
-      "ingresso": "10.10",
-      "uscita": "",
+      "classe": "1C",
+      "ingresso": "",
+      "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "1C",
+      "classe": "1M",
       "ingresso": "",
       "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4E",
+      "ingresso": "10.10",
+      "uscita": "",
       "sostituzione": "",
       "aula": ""
     }
@@ -57,6 +71,12 @@
       "ora": "3",
       "aula": "GARA DI LETTURA",
       "docente": "MALLONI"
+    },
+    {
+      "classe": "2E",
+      "ora": "3",
+      "aula": "Palestra",
+      "docente": "Gara di Lettura"
     },
     {
       "classe": "3F",
@@ -105,12 +125,6 @@
       "ora": "5",
       "aula": "227",
       "docente": "FATTORUSO"
-    },
-    {
-      "classe": "4E",
-      "ora": "2",
-      "aula": "114",
-      "docente": ""
     }
   ],
   "cambi_aula": [
