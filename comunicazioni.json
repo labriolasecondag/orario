@@ -1,5 +1,5 @@
 {
-  "data": "18/12/2026",
+  "data": "21/12/2026",
   "giorno_settimana": 0,
   "ingressi_uscite": [
     {
@@ -57,9 +57,50 @@
       "uscita": "",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "5B",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "1D",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "1E",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5F",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3D",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
+    {
+      "classe": "2N",
+      "ora": "1",
+      "aula": "220",
+      "docente": "CASCONE"
+    },
     {
       "classe": "5C",
       "ora": "2",
@@ -67,22 +108,40 @@
       "docente": "FORCELLINO"
     },
     {
-      "classe": "1D TUTTA",
-      "ora": "3",
-      "aula": "GARA DI LETTURA",
-      "docente": "MALLONI"
-    },
-    {
-      "classe": "2E",
-      "ora": "3",
-      "aula": "Palestra",
-      "docente": "Gara di Lettura"
-    },
-    {
       "classe": "3F",
       "ora": "2",
       "aula": "CHI",
       "docente": "DE RUVO"
+    },
+    {
+      "classe": "3I",
+      "ora": "2",
+      "aula": "226",
+      "docente": "LASERRA"
+    },
+    {
+      "classe": "3B",
+      "ora": "2",
+      "aula": "107",
+      "docente": "CORIGLIANO (5D)"
+    },
+    {
+      "classe": "2N",
+      "ora": "2",
+      "aula": "220",
+      "docente": "FATTORUSO"
+    },
+    {
+      "classe": "1D TUTTA",
+      "ora": "3",
+      "aula": "105",
+      "docente": "MALLONI gara di lettura"
+    },
+    {
+      "classe": "2E",
+      "ora": "3",
+      "aula": "206",
+      "docente": "Gara di Lettura CORIGLIANO"
     },
     {
       "classe": "3G",
@@ -97,22 +156,40 @@
       "docente": "FATTORUSO"
     },
     {
+      "classe": "4I",
+      "ora": "3",
+      "aula": "225",
+      "docente": "POLITO"
+    },
+    {
+      "classe": "2E",
+      "ora": "3",
+      "aula": "206",
+      "docente": "CORIGLIANO (5L)"
+    },
+    {
+      "classe": "5C",
+      "ora": "3",
+      "aula": "117",
+      "docente": "CASTRONUOVO"
+    },
+    {
+      "classe": "3F",
+      "ora": "3",
+      "aula": "107",
+      "docente": "REGA (REC)"
+    },
+    {
+      "classe": "4N",
+      "ora": "3",
+      "aula": "220",
+      "docente": ""
+    },
+    {
       "classe": "2C",
       "ora": "4",
       "aula": "217",
       "docente": "MALLONI"
-    },
-    {
-      "classe": "3I",
-      "ora": "2",
-      "aula": "226",
-      "docente": "LASERRA"
-    },
-    {
-      "classe": "4I",
-      "ora": "3",
-      "aula": "225",
-      "docente": ""
     },
     {
       "classe": "4E",
@@ -121,10 +198,40 @@
       "docente": "CASTRONUOVO"
     },
     {
+      "classe": "3F",
+      "ora": "4",
+      "aula": "107",
+      "docente": "PELUSO (5D)"
+    },
+    {
+      "classe": "4N",
+      "ora": "4",
+      "aula": "220",
+      "docente": ""
+    },
+    {
+      "classe": "2L",
+      "ora": "4-5",
+      "aula": "126",
+      "docente": "SCACCIA"
+    },
+    {
       "classe": "5I",
       "ora": "5",
       "aula": "227",
       "docente": "FATTORUSO"
+    },
+    {
+      "classe": "1D",
+      "ora": "5",
+      "aula": "105",
+      "docente": "GRANIERO"
+    },
+    {
+      "classe": "1B",
+      "ora": "5",
+      "aula": "212",
+      "docente": "FORCELLINO"
     }
   ],
   "cambi_aula": [
