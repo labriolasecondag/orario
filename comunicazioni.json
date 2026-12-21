@@ -1,93 +1,65 @@
 {
   "data": "21/12/2026",
-  "giorno_settimana": 0,
+  "giorno_settimana": 1,
   "ingressi_uscite": [
     {
-      "classe": "2C",
+      "classe": "4I",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4E",
       "ingresso": "9.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "2L",
-      "ingresso": "10.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1F",
-      "ingresso": "10.10",
-      "uscita": "",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1I",
-      "ingresso": "",
-      "uscita": "11.00",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
       "classe": "5G",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "GALATI ant. in 5h",
-      "aula": "212"
-    },
-    {
-      "classe": "1C",
-      "ingresso": "",
-      "uscita": "12.10",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1M",
-      "ingresso": "",
-      "uscita": "12.10",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "4E",
       "ingresso": "10.10",
       "uscita": "",
       "sostituzione": "",
       "aula": ""
     },
     {
-      "classe": "5B",
+      "classe": "1G",
       "ingresso": "10.10",
       "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "2N",
+      "ingresso": "10.10",
+      "uscita": "",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3H",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5C",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "4G",
+      "ingresso": "",
+      "uscita": "12.10",
       "sostituzione": "",
       "aula": ""
     },
     {
       "classe": "1D",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "1E",
-      "ingresso": "",
-      "uscita": "12.10",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "5F",
-      "ingresso": "",
-      "uscita": "13.05",
-      "sostituzione": "",
-      "aula": ""
-    },
-    {
-      "classe": "3D",
       "ingresso": "",
       "uscita": "13.05",
       "sostituzione": "",
@@ -96,150 +68,83 @@
   ],
   "sostituzioni": [
     {
-      "classe": "2N",
-      "ora": "1",
-      "aula": "220",
-      "docente": "CASCONE"
+      "classe": "2F",
+      "ora": "2",
+      "aula": "ECDL",
+      "docente": "ZAMMATARO"
     },
     {
-      "classe": "5C",
-      "ora": "2",
-      "aula": "128",
+      "classe": "2F",
+      "ora": "3",
+      "aula": "ECDL",
       "docente": "FORCELLINO"
     },
     {
-      "classe": "3F",
-      "ora": "2",
-      "aula": "CHI",
-      "docente": "DE RUVO"
-    },
-    {
       "classe": "3I",
-      "ora": "2",
+      "ora": "3",
       "aula": "226",
       "docente": "LASERRA"
     },
     {
-      "classe": "3B",
+      "classe": "5E",
       "ora": "2",
-      "aula": "107",
-      "docente": "CORIGLIANO (5D)"
+      "aula": "214",
+      "docente": "GIANNOTTI"
     },
     {
-      "classe": "2N",
-      "ora": "2",
-      "aula": "220",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "1D TUTTA",
-      "ora": "3",
-      "aula": "105",
-      "docente": "MALLONI gara di lettura"
-    },
-    {
-      "classe": "2E",
-      "ora": "3",
-      "aula": "206",
-      "docente": "Gara di Lettura CORIGLIANO"
-    },
-    {
-      "classe": "3G",
-      "ora": "3",
-      "aula": "207",
-      "docente": "FORCELLINO"
-    },
-    {
-      "classe": "3C",
-      "ora": "3",
-      "aula": "217",
-      "docente": "FATTORUSO"
-    },
-    {
-      "classe": "4I",
-      "ora": "3",
-      "aula": "225",
-      "docente": "POLITO"
-    },
-    {
-      "classe": "2E",
-      "ora": "3",
-      "aula": "206",
-      "docente": "CORIGLIANO (5L)"
-    },
-    {
-      "classe": "5C",
-      "ora": "3",
+      "classe": "1I",
+      "ora": "4",
       "aula": "117",
-      "docente": "CASTRONUOVO"
+      "docente": "TIBALDI"
     },
     {
       "classe": "3F",
       "ora": "3",
-      "aula": "107",
-      "docente": "REGA (REC)"
-    },
-    {
-      "classe": "4N",
-      "ora": "3",
-      "aula": "220",
-      "docente": ""
-    },
-    {
-      "classe": "2C",
-      "ora": "4",
-      "aula": "217",
-      "docente": "MALLONI"
-    },
-    {
-      "classe": "4E",
-      "ora": "4",
-      "aula": "226",
-      "docente": "CASTRONUOVO"
-    },
-    {
-      "classe": "3F",
-      "ora": "4",
-      "aula": "107",
-      "docente": "PELUSO (5D)"
-    },
-    {
-      "classe": "4N",
-      "ora": "4",
-      "aula": "220",
-      "docente": ""
-    },
-    {
-      "classe": "2L",
-      "ora": "4-5",
-      "aula": "126",
-      "docente": "SCACCIA"
-    },
-    {
-      "classe": "5I",
-      "ora": "5",
-      "aula": "227",
+      "aula": "105",
       "docente": "FATTORUSO"
     },
     {
-      "classe": "1D",
+      "classe": "3B",
       "ora": "5",
-      "aula": "105",
-      "docente": "GRANIERO"
+      "aula": "201",
+      "docente": "LAUDANI"
     },
     {
-      "classe": "1B",
+      "classe": "4N",
+      "ora": "3",
+      "aula": "214",
+      "docente": "GALLO"
+    },
+    {
+      "classe": "3L",
       "ora": "5",
-      "aula": "212",
-      "docente": "FORCELLINO"
+      "aula": "214",
+      "docente": "DIONISI"
+    },
+    {
+      "classe": "1M",
+      "ora": "3",
+      "aula": "119",
+      "docente": "ZAMMATARO"
+    },
+    {
+      "classe": "1M",
+      "ora": "4",
+      "aula": "119",
+      "docente": "REGA"
+    },
+    {
+      "classe": "5B",
+      "ora": "5",
+      "aula": "130",
+      "docente": "GALLO"
+    },
+    {
+      "classe": "3B",
+      "ora": "4",
+      "aula": "107",
+      "docente": "AZZARITA"
     }
   ],
-  "cambi_aula": [
-    {
-      "ora": "4-5",
-      "classe": "CAMPIONATI ASTRONOMIA",
-      "aula": "214",
-      "docente": "ANITORI"
-    }
-  ]
+  "cambi_aula": []
 }
