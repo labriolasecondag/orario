@@ -64,6 +64,27 @@
       "uscita": "13.05",
       "sostituzione": "",
       "aula": ""
+    },
+    {
+      "classe": "2E",
+      "ingresso": "",
+      "uscita": "12.10",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "5F",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
+    },
+    {
+      "classe": "3N",
+      "ingresso": "",
+      "uscita": "13.05",
+      "sostituzione": "",
+      "aula": ""
     }
   ],
   "sostituzioni": [
@@ -89,7 +110,7 @@
       "classe": "5E",
       "ora": "2",
       "aula": "214",
-      "docente": "GIANNOTTI"
+      "docente": "FATTORUSO"
     },
     {
       "classe": "1I",
@@ -113,7 +134,7 @@
       "classe": "4N",
       "ora": "3",
       "aula": "214",
-      "docente": "GALLO"
+      "docente": "LAUDANI"
     },
     {
       "classe": "3L",
@@ -137,13 +158,25 @@
       "classe": "5B",
       "ora": "5",
       "aula": "130",
-      "docente": "GALLO"
+      "docente": "AZZARITA"
     },
     {
       "classe": "3B",
       "ora": "4",
       "aula": "107",
       "docente": "AZZARITA"
+    },
+    {
+      "classe": "4F",
+      "ora": "1",
+      "aula": "202",
+      "docente": "AZZARITA"
+    },
+    {
+      "classe": "3E",
+      "ora": "3",
+      "aula": "205",
+      "docente": "SCACCIA"
     }
   ],
   "cambi_aula": []
